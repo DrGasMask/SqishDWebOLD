@@ -1,0 +1,16 @@
+{
+  "name": "electron-app",
+  "version": "1.0.0",
+  "description": "My SqishDWeb Electron browser",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^26.1.0",
+    "electron-packager": "^17.1.2"
+  },
+  "keywords": [],
+  "author": "Sqish",
+  "license": "MIT"
+}
